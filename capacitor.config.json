@@ -1,0 +1,9 @@
+{
+  "appId": "cn.xhhaoka.admin",
+  "appName": "浩卡后台",
+  "webDir": "www",
+  "server": {
+    "url": "https://xhhaoka.cn/admin",
+    "cleartext": false
+  }
+}
